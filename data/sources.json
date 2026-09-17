@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "user": "arjun",
+    "week": { "start": "2026-09-21", "end": "2026-09-25" },
+    "note": "Verbatim from Assignment_1_DataPack_ExecutiveProductivityAgent.pdf. Curly quotes normalised to straight quotes. Times are local (IST)."
+  },
+  "people": {
+    "arjun": { "name": "Arjun Malhotra", "short": "Arjun", "role": "VP Sales (agent's user)", "email": "arjun.malhotra@veridian-corp.example" },
+    "neha": { "name": "Neha Kapoor", "short": "Neha", "role": "Marketing Lead", "email": "neha.kapoor@veridian-corp.example" },
+    "raghav": { "name": "Raghav Sethi", "short": "Raghav", "role": "Ops Manager", "email": "raghav.sethi@veridian-corp.example" },
+    "divya": { "name": "Divya Rao", "short": "Divya", "role": "Finance", "email": "divya.rao@veridian-corp.example" },
+    "priya": { "name": "Priya Nair", "short": "Priya", "role": "Meridian Logistics (external client)", "email": "priya.nair@meridianlogistics.example" },
+    "facilities": { "name": "Facilities", "short": "Facilities", "role": "Internal distribution list", "email": "facilities@veridian-corp.example" },
+    "allstaff": { "name": "All Staff", "short": "All Staff", "role": "Distribution", "email": null }
+  },
+  "sources": [
+    { "id": "MTG-01", "type": "meeting", "at": "2026-09-21T09:35", "title": "Leadership Sync (Mon 9:00-9:35)", "speaker": "arjun", "text": "Let's keep this quick. Neha, where are we on the Q3 campaign deck?" },
+    { "id": "MTG-02", "type": "meeting", "at": "2026-09-21T09:35", "title": "Leadership Sync (Mon 9:00-9:35)", "speaker": "neha", "text": "Draft is 80% done. I'll send it to Arjun for review by Wednesday." },
+    { "id": "MTG-03", "type": "meeting", "at": "2026-09-21T09:35", "title": "Leadership Sync (Mon 9:00-9:35)", "speaker": "arjun", "text": "Good. Also, remind me — I told Raghav I'd send him the updated vendor list. I'll get that to him by end of day tomorrow." },
+    { "id": "MTG-04", "type": "meeting", "at": "2026-09-21T09:35", "title": "Leadership Sync (Mon 9:00-9:35)", "speaker": "raghav", "text": "Appreciated. Separately, the Mumbai office renewal paperwork needs someone to sign off this week. Not sure whose desk that's on right now." },
+    { "id": "MTG-05", "type": "meeting", "at": "2026-09-21T09:35", "title": "Leadership Sync (Mon 9:00-9:35)", "speaker": "divya", "text": "I think that's supposed to be Facilities, but I haven't seen anyone pick it up." },
+    { "id": "MTG-06", "type": "meeting", "at": "2026-09-21T09:35", "title": "Leadership Sync (Mon 9:00-9:35)", "speaker": "arjun", "text": "Okay, flag it, don't assume. Divya, can you also pull the July expense variance report before Thursday's board prep?" },
+    { "id": "MTG-07", "type": "meeting", "at": "2026-09-21T09:35", "title": "Leadership Sync (Mon 9:00-9:35)", "speaker": "divya", "text": "Yes, I'll have it ready Wednesday evening." },
+    { "id": "MTG-08", "type": "meeting", "at": "2026-09-21T09:35", "title": "Leadership Sync (Mon 9:00-9:35)", "speaker": "arjun", "text": "One more thing — client call with Meridian Logistics got pushed. I need to reconfirm the new time with their team myself." },
+    { "id": "MTG-09", "type": "meeting", "at": "2026-09-21T09:35", "title": "Leadership Sync (Mon 9:00-9:35)", "speaker": "neha", "text": "Also, just a reminder, the campaign deck review — I said Wednesday, but realistically Thursday morning is safer." },
+    { "id": "MTG-10", "type": "meeting", "at": "2026-09-21T09:35", "title": "Leadership Sync (Mon 9:00-9:35)", "speaker": "arjun", "text": "Noted. Let's close here." },
+
+    { "id": "E1-1", "type": "email", "thread": "T1", "subject": "Vendor List", "at": "2026-09-21T09:50", "from": "raghav", "to": ["arjun"], "text": "Following up from the sync — can you send the updated vendor list today?" },
+    { "id": "E1-2", "type": "email", "thread": "T1", "subject": "Vendor List", "at": "2026-09-21T17:40", "from": "arjun", "to": ["raghav"], "text": "Running behind, will send first thing tomorrow morning instead." },
+    { "id": "E1-3", "type": "email", "thread": "T1", "subject": "Vendor List", "at": "2026-09-22T09:15", "from": "raghav", "to": ["arjun"], "text": "No worries, whenever you get a chance today works." },
+    { "id": "E1-4", "type": "email", "thread": "T1", "subject": "Vendor List", "at": "2026-09-22T18:30", "from": "arjun", "to": ["raghav"], "text": "Sorry, got pulled into board prep — will send by tomorrow (Wednesday) morning for sure." },
+    { "id": "E1-5", "type": "email", "thread": "T1", "subject": "Vendor List", "at": "2026-09-23T08:45", "from": "raghav", "to": ["arjun"], "text": "Just checking — still good for this morning?" },
+
+    { "id": "E2-1", "type": "email", "thread": "T2", "subject": "Q3 Campaign Deck", "at": "2026-09-21T11:00", "from": "neha", "to": ["arjun"], "text": "Deck's coming together, still targeting Wednesday for your review." },
+    { "id": "E2-2", "type": "email", "thread": "T2", "subject": "Q3 Campaign Deck", "at": "2026-09-22T16:15", "from": "neha", "to": ["arjun"], "text": "Heads up — shifting the review to Thursday morning instead of Wednesday, need one more day on the data slides." },
+    { "id": "E2-3", "type": "email", "thread": "T2", "subject": "Q3 Campaign Deck", "at": "2026-09-23T10:00", "from": "arjun", "to": ["neha"], "text": "Understood, Thursday morning works. What time exactly?" },
+    { "id": "E2-4", "type": "email", "thread": "T2", "subject": "Q3 Campaign Deck", "at": "2026-09-23T10:20", "from": "neha", "to": ["arjun"], "text": "Let's say 9:30 AM Thursday, before your board prep block." },
+    { "id": "E2-5", "type": "email", "thread": "T2", "subject": "Q3 Campaign Deck", "at": "2026-09-24T08:00", "from": "neha", "to": ["arjun"], "text": "Deck is ready, attaching the draft ahead of our 9:30 review." },
+
+    { "id": "E3-1", "type": "email", "thread": "T3", "subject": "Call Reschedule", "at": "2026-09-21T13:00", "from": "priya", "to": ["arjun"], "text": "Our scheduled call this week got bumped from our side — can you propose a new time? We're flexible Tuesday–Thursday afternoons." },
+    { "id": "E3-2", "type": "email", "thread": "T3", "subject": "Call Reschedule", "at": "2026-09-22T15:00", "from": "arjun", "to": ["priya"], "text": "Apologies for the delay — how about Wednesday 3:00 PM?" },
+    { "id": "E3-3", "type": "email", "thread": "T3", "subject": "Call Reschedule", "at": "2026-09-22T17:45", "from": "priya", "to": ["arjun"], "text": "Wednesday 3 PM works on our end, confirmed." },
+    { "id": "E3-4", "type": "email", "thread": "T3", "subject": "Call Reschedule", "at": "2026-09-23T13:30", "from": "priya", "to": ["arjun"], "text": "Quick check — still on for 3 PM today?" },
+    { "id": "E3-5", "type": "email", "thread": "T3", "subject": "Call Reschedule", "at": "2026-09-23T14:00", "from": "arjun", "to": ["priya"], "text": "Yes, confirmed, see you at 3." },
+
+    { "id": "E4-1", "type": "email", "thread": "T4", "subject": "Expense Variance Report", "at": "2026-09-21T14:30", "from": "divya", "to": ["arjun"], "text": "Starting on the July variance numbers, targeting Thursday morning for board prep as discussed." },
+    { "id": "E4-2", "type": "email", "thread": "T4", "subject": "Expense Variance Report", "at": "2026-09-22T09:00", "from": "arjun", "to": ["divya"], "text": "Actually, can I get it by Wednesday evening instead? Want time to review before Thursday." },
+    { "id": "E4-3", "type": "email", "thread": "T4", "subject": "Expense Variance Report", "at": "2026-09-22T09:40", "from": "divya", "to": ["arjun"], "text": "Wednesday evening is tight but doable, I'll prioritize it." },
+    { "id": "E4-4", "type": "email", "thread": "T4", "subject": "Expense Variance Report", "at": "2026-09-23T18:00", "from": "divya", "to": ["arjun"], "text": "Report attached, sent as promised." },
+    { "id": "E4-5", "type": "email", "thread": "T4", "subject": "Expense Variance Report", "at": "2026-09-23T18:10", "from": "arjun", "to": ["divya"], "text": "Got it, thank you — exactly what I needed before tomorrow." },
+
+    { "id": "E5-1", "type": "email", "thread": "T5", "subject": "Mumbai Office Lease Renewal", "at": "2026-09-21T10:15", "from": "facilities", "to": ["allstaff"], "text": "Reminder: the Mumbai office lease renewal requires an authorized signature by Friday, 25 September." },
+    { "id": "E5-2", "type": "email", "thread": "T5", "subject": "Mumbai Office Lease Renewal", "at": "2026-09-22T11:00", "from": "raghav", "to": ["arjun", "divya"], "text": "Following up from the sync — has anyone confirmed who's signing off on the Mumbai renewal? Don't think it's been assigned." },
+    { "id": "E5-3", "type": "email", "thread": "T5", "subject": "Mumbai Office Lease Renewal", "at": "2026-09-23T09:30", "from": "divya", "to": ["raghav", "arjun"], "text": "Not on my end — I believe this typically sits with Facilities directly, not us." },
+    { "id": "E5-4", "type": "email", "thread": "T5", "subject": "Mumbai Office Lease Renewal", "at": "2026-09-24T16:00", "from": "facilities", "to": ["allstaff"], "text": "Second reminder: signature is still pending. Deadline is Friday, 25 September, end of day." },
+    { "id": "E5-5", "type": "email", "thread": "T5", "subject": "Mumbai Office Lease Renewal", "at": "2026-09-24T16:45", "from": "raghav", "to": ["arjun"], "text": "This is now one day out and still unowned — can you confirm who's handling it?" },
+
+    { "id": "VN-1", "type": "voice", "at": "2026-09-21T18:40", "title": "Arjun's voice memo (in cab)", "speaker": "arjun", "text": "Quick note to self — need to get Raghav that vendor list, I think I said today but it might slip to tomorrow morning, remind me. Also still haven't heard back on the Mumbai lease thing, someone needs to own that, I don't think it's me." },
+    { "id": "VN-2", "type": "voice", "at": "2026-09-23T08:15", "title": "Arjun's voice memo", "speaker": "arjun", "text": "Reminder — expense variance report from Divya needs to be in my hands by Wednesday evening, not Thursday, I want time to go through it before board prep. Also Meridian call — I owe Priya a time, need to lock that in today." },
+
+    { "id": "CAL-A01", "type": "calendar", "owner": "arjun", "start": "2026-09-21T09:00", "end": "2026-09-21T09:35", "text": "Leadership Sync" },
+    { "id": "CAL-A02", "type": "calendar", "owner": "arjun", "start": "2026-09-21T14:00", "end": "2026-09-21T14:30", "text": "1:1 with Neha" },
+    { "id": "CAL-A03", "type": "calendar", "owner": "arjun", "start": "2026-09-21T16:00", "end": "2026-09-21T17:00", "text": "Blocked" },
+    { "id": "CAL-A04", "type": "calendar", "owner": "arjun", "start": "2026-09-22T11:00", "end": "2026-09-22T12:00", "text": "Internal Budget Review" },
+    { "id": "CAL-A05", "type": "calendar", "owner": "arjun", "start": "2026-09-22T15:00", "end": "2026-09-22T15:30", "text": "Blocked" },
+    { "id": "CAL-A06", "type": "calendar", "owner": "arjun", "start": "2026-09-23T15:00", "end": "2026-09-23T15:30", "text": "Call — Meridian Logistics" },
+    { "id": "CAL-A07", "type": "calendar", "owner": "arjun", "start": "2026-09-23T18:00", "end": "2026-09-23T18:15", "text": "Blocked" },
+    { "id": "CAL-A08", "type": "calendar", "owner": "arjun", "start": "2026-09-24T09:00", "end": "2026-09-24T10:00", "text": "Board Prep Session" },
+    { "id": "CAL-A09", "type": "calendar", "owner": "arjun", "start": "2026-09-24T16:00", "end": "2026-09-24T17:00", "text": "Hiring Panel — Sales Associate" },
+    { "id": "CAL-A10", "type": "calendar", "owner": "arjun", "start": "2026-09-25T10:00", "end": "2026-09-25T10:30", "text": "Facilities Check-in" },
+    { "id": "CAL-A11", "type": "calendar", "owner": "arjun", "start": "2026-09-25T13:00", "end": "2026-09-25T14:00", "text": "Blocked" },
+
+    { "id": "CAL-N01", "type": "calendar", "owner": "neha", "start": "2026-09-21T10:00", "end": "2026-09-21T11:00", "text": "Blocked" },
+    { "id": "CAL-N02", "type": "calendar", "owner": "neha", "start": "2026-09-21T14:00", "end": "2026-09-21T14:30", "text": "1:1 with Arjun" },
+    { "id": "CAL-N03", "type": "calendar", "owner": "neha", "start": "2026-09-22T13:00", "end": "2026-09-22T14:00", "text": "Campaign Vendor Call" },
+    { "id": "CAL-N04", "type": "calendar", "owner": "neha", "start": "2026-09-23T10:00", "end": "2026-09-23T10:30", "text": "Deck Prep" },
+    { "id": "CAL-N05", "type": "calendar", "owner": "neha", "start": "2026-09-23T13:00", "end": "2026-09-23T15:00", "text": "Blocked" },
+    { "id": "CAL-N06", "type": "calendar", "owner": "neha", "start": "2026-09-24T09:30", "end": "2026-09-24T10:00", "text": "Deck Review with Arjun" },
+    { "id": "CAL-N07", "type": "calendar", "owner": "neha", "start": "2026-09-25T11:00", "end": "2026-09-25T12:00", "text": "Blocked" },
+
+    { "id": "CAL-R01", "type": "calendar", "owner": "raghav", "start": "2026-09-21T09:00", "end": "2026-09-21T09:35", "text": "Leadership Sync" },
+    { "id": "CAL-R02", "type": "calendar", "owner": "raghav", "start": "2026-09-21T13:00", "end": "2026-09-21T14:00", "text": "Blocked" },
+    { "id": "CAL-R03", "type": "calendar", "owner": "raghav", "start": "2026-09-22T11:00", "end": "2026-09-22T12:00", "text": "Internal Budget Review" },
+    { "id": "CAL-R04", "type": "calendar", "owner": "raghav", "start": "2026-09-22T15:30", "end": "2026-09-22T16:00", "text": "Ops Standup" },
+    { "id": "CAL-R05", "type": "calendar", "owner": "raghav", "start": "2026-09-23T09:00", "end": "2026-09-23T11:00", "text": "Blocked" },
+    { "id": "CAL-R06", "type": "calendar", "owner": "raghav", "start": "2026-09-24T14:00", "end": "2026-09-24T15:00", "text": "Blocked" },
+    { "id": "CAL-R07", "type": "calendar", "owner": "raghav", "start": "2026-09-25T10:00", "end": "2026-09-25T10:30", "text": "Facilities Check-in" },
+    { "id": "CAL-R08", "type": "calendar", "owner": "raghav", "start": "2026-09-25T15:00", "end": "2026-09-25T16:00", "text": "Blocked" },
+
+    { "id": "CAL-D01", "type": "calendar", "owner": "divya", "start": "2026-09-21T14:30", "end": "2026-09-21T15:00", "text": "Budget Prep" },
+    { "id": "CAL-D02", "type": "calendar", "owner": "divya", "start": "2026-09-21T16:00", "end": "2026-09-21T17:00", "text": "Blocked" },
+    { "id": "CAL-D03", "type": "calendar", "owner": "divya", "start": "2026-09-22T09:00", "end": "2026-09-22T09:15", "text": "Quick Call with Arjun" },
+    { "id": "CAL-D04", "type": "calendar", "owner": "divya", "start": "2026-09-22T11:00", "end": "2026-09-22T12:00", "text": "Internal Budget Review" },
+    { "id": "CAL-D05", "type": "calendar", "owner": "divya", "start": "2026-09-23T13:00", "end": "2026-09-23T14:00", "text": "Blocked" },
+    { "id": "CAL-D06", "type": "calendar", "owner": "divya", "start": "2026-09-24T09:00", "end": "2026-09-24T10:00", "text": "Board Prep Session" },
+    { "id": "CAL-D07", "type": "calendar", "owner": "divya", "start": "2026-09-24T14:00", "end": "2026-09-24T15:00", "text": "Blocked" },
+    { "id": "CAL-D08", "type": "calendar", "owner": "divya", "start": "2026-09-25T10:00", "end": "2026-09-25T11:00", "text": "Blocked" }
+  ]
+}

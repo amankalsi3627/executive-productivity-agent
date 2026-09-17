@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "producer": "Claude (LLM extraction per scripts/extraction_prompt.txt), reviewed by the author against the data pack",
+    "rules": "Every mention cites one source ID and a quote that must appear verbatim in that source (enforced by test/grounding.test.js). Deadlines are resolved with the interpretation table in ASSUMPTIONS.md."
+  },
+  "items": [
+    { "id": "VENDOR_LIST", "type": "mine", "title": "Send the updated vendor list to Raghav", "owner": "arjun", "to": "raghav", "observable": true, "keywords": ["vendor", "list"] },
+    { "id": "MERIDIAN_TIME", "type": "mine", "title": "Agree the new Meridian call time with Priya", "owner": "arjun", "to": "priya", "observable": true, "keywords": ["meridian", "priya", "reschedule", "client call"] },
+    { "id": "VARIANCE_REVIEW", "type": "mine", "title": "Go through the July variance report before board prep", "owner": "arjun", "to": null, "observable": false, "dependsOn": "VARIANCE_REPORT", "keywords": ["variance", "expense", "report", "board prep"] },
+    { "id": "DECK", "type": "waiting", "title": "Q3 campaign deck draft for your review", "owner": "neha", "to": "arjun", "observable": true, "keywords": ["deck", "campaign", "q3"] },
+    { "id": "VARIANCE_REPORT", "type": "waiting", "title": "July expense variance report", "owner": "divya", "to": "arjun", "observable": true, "keywords": ["variance", "expense", "report"] },
+    { "id": "MUMBAI_LEASE", "type": "unowned", "title": "Authorised sign-off on the Mumbai office lease renewal", "owner": null, "to": null, "observable": true, "keywords": ["mumbai", "lease", "renewal", "sign", "facilities"] },
+    { "id": "DECK_REVIEW", "type": "event", "title": "Q3 deck review with Neha", "owner": "arjun", "with": ["neha"], "keywords": ["deck", "review", "neha"] },
+    { "id": "MERIDIAN_CALL", "type": "event", "title": "Call with Priya (Meridian Logistics)", "owner": "arjun", "with": ["priya"], "keywords": ["meridian", "priya", "call"] }
+  ],
+  "mentions": [
+    { "item": "VENDOR_LIST", "source": "MTG-03", "kind": "commit", "actor": "arjun", "due": { "at": "2026-09-22T18:00", "text": "end of day Tue 22 Sep" }, "quote": "I'll get that to him by end of day tomorrow." },
+    { "item": "VENDOR_LIST", "source": "E1-1", "kind": "request", "actor": "raghav", "due": { "at": "2026-09-21T18:00", "text": "today, Mon 21 Sep" }, "quote": "can you send the updated vendor list today?" },
+    { "item": "VENDOR_LIST", "source": "E1-2", "kind": "commit", "actor": "arjun", "due": { "at": "2026-09-22T10:00", "text": "first thing Tue morning" }, "quote": "will send first thing tomorrow morning instead." },
+    { "item": "VENDOR_LIST", "source": "VN-1", "kind": "restate", "actor": "arjun", "due": { "at": "2026-09-22T10:00", "text": "Tue morning (may slip)" }, "quote": "it might slip to tomorrow morning, remind me." },
+    { "item": "VENDOR_LIST", "source": "E1-3", "kind": "accept", "actor": "raghav", "due": { "at": "2026-09-22T18:00", "text": "any time Tue 22 Sep" }, "quote": "whenever you get a chance today works." },
+    { "item": "VENDOR_LIST", "source": "E1-4", "kind": "commit", "actor": "arjun", "due": { "at": "2026-09-23T12:00", "text": "Wed morning, \"for sure\"" }, "quote": "will send by tomorrow (Wednesday) morning for sure." },
+    { "item": "VENDOR_LIST", "source": "E1-5", "kind": "chase", "actor": "raghav", "quote": "still good for this morning?" },
+
+    { "item": "MERIDIAN_TIME", "source": "MTG-08", "kind": "commit", "actor": "arjun", "quote": "I need to reconfirm the new time with their team myself." },
+    { "item": "MERIDIAN_TIME", "source": "E3-1", "kind": "request", "actor": "priya", "note": "Priya is flexible Tue–Thu afternoons", "quote": "can you propose a new time?" },
+    { "item": "MERIDIAN_TIME", "source": "E3-2", "kind": "progress", "actor": "arjun", "note": "Proposed Wed 3:00 PM", "quote": "how about Wednesday 3:00 PM?" },
+    { "item": "MERIDIAN_TIME", "source": "E3-3", "kind": "done", "actor": "priya", "note": "Priya confirmed Wed 3 PM", "quote": "Wednesday 3 PM works on our end, confirmed." },
+    { "item": "MERIDIAN_TIME", "source": "VN-2", "kind": "restate", "actor": "arjun", "due": { "at": "2026-09-23T18:00", "text": "today, Wed 23 Sep" }, "quote": "I owe Priya a time, need to lock that in today." },
+
+    { "item": "MERIDIAN_CALL", "source": "CAL-A06", "kind": "schedule", "status": "calendar", "start": "2026-09-23T15:00", "end": "2026-09-23T15:30", "quote": "Call — Meridian Logistics" },
+    { "item": "MERIDIAN_CALL", "source": "E3-2", "kind": "schedule", "status": "proposed", "start": "2026-09-23T15:00", "quote": "how about Wednesday 3:00 PM?" },
+    { "item": "MERIDIAN_CALL", "source": "E3-3", "kind": "schedule", "status": "confirmed", "start": "2026-09-23T15:00", "quote": "Wednesday 3 PM works on our end, confirmed." },
+    { "item": "MERIDIAN_CALL", "source": "E3-4", "kind": "chase", "actor": "priya", "quote": "still on for 3 PM today?" },
+    { "item": "MERIDIAN_CALL", "source": "E3-5", "kind": "schedule", "status": "confirmed", "start": "2026-09-23T15:00", "quote": "Yes, confirmed, see you at 3." },
+
+    { "item": "VARIANCE_REPORT", "source": "MTG-06", "kind": "request", "actor": "arjun", "due": { "at": "2026-09-24T09:00", "text": "before Thu board prep (9:00 AM)" }, "quote": "can you also pull the July expense variance report before Thursday's board prep?" },
+    { "item": "VARIANCE_REPORT", "source": "MTG-07", "kind": "commit", "actor": "divya", "due": { "at": "2026-09-23T21:00", "text": "Wed evening" }, "quote": "I'll have it ready Wednesday evening." },
+    { "item": "VARIANCE_REPORT", "source": "E4-1", "kind": "commit", "actor": "divya", "due": { "at": "2026-09-24T09:00", "text": "Thu morning, before board prep" }, "note": "Says \"as discussed\", but the sync agreed Wednesday evening", "quote": "targeting Thursday morning for board prep as discussed." },
+    { "item": "VARIANCE_REPORT", "source": "E4-2", "kind": "request", "actor": "arjun", "due": { "at": "2026-09-23T21:00", "text": "Wed evening" }, "quote": "can I get it by Wednesday evening instead?" },
+    { "item": "VARIANCE_REPORT", "source": "E4-3", "kind": "commit", "actor": "divya", "due": { "at": "2026-09-23T21:00", "text": "Wed evening" }, "quote": "Wednesday evening is tight but doable" },
+    { "item": "VARIANCE_REPORT", "source": "VN-2", "kind": "restate", "actor": "arjun", "due": { "at": "2026-09-23T21:00", "text": "Wed evening" }, "quote": "needs to be in my hands by Wednesday evening, not Thursday" },
+    { "item": "VARIANCE_REPORT", "source": "E4-4", "kind": "done", "actor": "divya", "note": "Report delivered Wed 6:00 PM", "quote": "Report attached, sent as promised." },
+    { "item": "VARIANCE_REPORT", "source": "E4-5", "kind": "ack", "actor": "arjun", "quote": "Got it, thank you" },
+
+    { "item": "VARIANCE_REVIEW", "source": "E4-2", "kind": "commit", "actor": "arjun", "due": { "at": "2026-09-24T09:00", "text": "before Thu board prep (9:00 AM)" }, "quote": "Want time to review before Thursday." },
+    { "item": "VARIANCE_REVIEW", "source": "VN-2", "kind": "restate", "actor": "arjun", "due": { "at": "2026-09-24T09:00", "text": "before Thu board prep (9:00 AM)" }, "quote": "I want time to go through it before board prep." },
+    { "item": "VARIANCE_REVIEW", "source": "E4-5", "kind": "progress", "actor": "arjun", "note": "Report received; no record of the review itself", "quote": "exactly what I needed before tomorrow." },
+
+    { "item": "DECK", "source": "MTG-02", "kind": "commit", "actor": "neha", "due": { "at": "2026-09-23T18:00", "text": "by Wed 23 Sep" }, "quote": "I'll send it to Arjun for review by Wednesday." },
+    { "item": "DECK", "source": "MTG-09", "kind": "commit", "actor": "neha", "due": { "at": "2026-09-24T12:00", "text": "Thu morning" }, "quote": "realistically Thursday morning is safer." },
+    { "item": "DECK", "source": "MTG-10", "kind": "accept", "actor": "arjun", "due": { "at": "2026-09-24T12:00", "text": "Thu morning" }, "quote": "Noted." },
+    { "item": "DECK", "source": "E2-1", "kind": "commit", "actor": "neha", "due": { "at": "2026-09-23T18:00", "text": "Wed 23 Sep" }, "note": "Email says Wednesday again, after the sync moved it to Thursday", "quote": "still targeting Wednesday for your review." },
+    { "item": "DECK", "source": "E2-2", "kind": "commit", "actor": "neha", "due": { "at": "2026-09-24T12:00", "text": "Thu morning" }, "quote": "shifting the review to Thursday morning instead of Wednesday" },
+    { "item": "DECK", "source": "E2-3", "kind": "accept", "actor": "arjun", "due": { "at": "2026-09-24T12:00", "text": "Thu morning" }, "quote": "Understood, Thursday morning works." },
+    { "item": "DECK", "source": "E2-4", "kind": "commit", "actor": "neha", "due": { "at": "2026-09-24T09:30", "text": "Thu 9:30 AM" }, "quote": "Let's say 9:30 AM Thursday" },
+    { "item": "DECK", "source": "E2-5", "kind": "done", "actor": "neha", "note": "Draft attached Thu 8:00 AM", "quote": "Deck is ready, attaching the draft" },
+
+    { "item": "DECK_REVIEW", "source": "CAL-N06", "kind": "schedule", "status": "calendar", "start": "2026-09-24T09:30", "end": "2026-09-24T10:00", "quote": "Deck Review with Arjun" },
+    { "item": "DECK_REVIEW", "source": "E2-4", "kind": "schedule", "status": "agreed", "start": "2026-09-24T09:30", "note": "Neha believes this is before your board prep block", "quote": "Let's say 9:30 AM Thursday, before your board prep block." },
+    { "item": "DECK_REVIEW", "source": "E2-5", "kind": "restate", "actor": "neha", "quote": "ahead of our 9:30 review." },
+
+    { "item": "MUMBAI_LEASE", "source": "MTG-04", "kind": "ownership_unclear", "actor": "raghav", "due": { "at": "2026-09-25T18:00", "text": "this week (Fri 25 Sep)" }, "quote": "Not sure whose desk that's on right now." },
+    { "item": "MUMBAI_LEASE", "source": "MTG-05", "kind": "ownership_guess", "actor": "divya", "candidate": "facilities", "quote": "I think that's supposed to be Facilities, but I haven't seen anyone pick it up." },
+    { "item": "MUMBAI_LEASE", "source": "MTG-06", "kind": "instruction", "actor": "arjun", "note": "Arjun asked for this to be flagged, not assumed", "quote": "flag it, don't assume." },
+    { "item": "MUMBAI_LEASE", "source": "E5-1", "kind": "deadline_notice", "actor": "facilities", "due": { "at": "2026-09-25T18:00", "text": "Fri 25 Sep" }, "quote": "requires an authorized signature by Friday, 25 September." },
+    { "item": "MUMBAI_LEASE", "source": "VN-1", "kind": "ownership_disclaim", "actor": "arjun", "quote": "someone needs to own that, I don't think it's me." },
+    { "item": "MUMBAI_LEASE", "source": "E5-2", "kind": "ownership_unclear", "actor": "raghav", "quote": "has anyone confirmed who's signing off on the Mumbai renewal?" },
+    { "item": "MUMBAI_LEASE", "source": "E5-3", "kind": "ownership_disclaim", "actor": "divya", "candidate": "facilities", "quote": "I believe this typically sits with Facilities directly, not us." },
+    { "item": "MUMBAI_LEASE", "source": "E5-4", "kind": "deadline_notice", "actor": "facilities", "due": { "at": "2026-09-25T18:00", "text": "Fri 25 Sep, end of day" }, "quote": "Deadline is Friday, 25 September, end of day." },
+    { "item": "MUMBAI_LEASE", "source": "E5-5", "kind": "ownership_unclear", "actor": "raghav", "quote": "still unowned — can you confirm who's handling it?" }
+  ]
+}
