@@ -6,8 +6,7 @@ Every statement links back to the exact source line it came from. The agent neve
 
 **Built with:** Python 3.9+, Streamlit (web app), pytest (tests). The core agent uses only the Python standard library.
 
-**Live demo:** `<your Streamlit Cloud URL>`
-**Demo video:** `<your Google Drive link>`
+**Live demo:** https://aman-exec-brief-agent.streamlit.app
 
 ---
 
@@ -86,7 +85,7 @@ scripts/
   extraction_prompt.txt   the prompt it uses
 tests/             pytest suites
 presentation/      10-slide deck, architecture diagram, screenshots
-ARCHITECTURE.md  ASSUMPTIONS.md  AI_TOOLS.md  DEMO_SCRIPT.md
+ARCHITECTURE.md  ASSUMPTIONS.md  DEMO_SCRIPT.md
 ```
 
 ## Put it online (free) with Streamlit Community Cloud
